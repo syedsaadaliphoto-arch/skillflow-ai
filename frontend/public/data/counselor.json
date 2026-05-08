@@ -1,0 +1,96 @@
+{
+  "questions": [
+    {
+      "id": "interests",
+      "type": "multi",
+      "max_selections": 3,
+      "promptKey": "chat.q.interests.prompt",
+      "options": [
+        { "id": "web",       "labelKey": "chat.q.interests.opt.web",       "tags": { "interest:web": 1.0, "interest:code": 0.4 } },
+        { "id": "data",      "labelKey": "chat.q.interests.opt.data",      "tags": { "interest:data": 1.0, "interest:math": 0.4 } },
+        { "id": "ai",        "labelKey": "chat.q.interests.opt.ai",        "tags": { "interest:ai": 1.0, "interest:code": 0.3, "interest:math": 0.4 } },
+        { "id": "design",    "labelKey": "chat.q.interests.opt.design",    "tags": { "interest:design": 1.0, "interest:creative": 0.6 } },
+        { "id": "mobile",    "labelKey": "chat.q.interests.opt.mobile",    "tags": { "interest:mobile": 1.0, "interest:code": 0.4 } },
+        { "id": "security",  "labelKey": "chat.q.interests.opt.security",  "tags": { "interest:security": 1.0, "interest:code": 0.3 } },
+        { "id": "games",     "labelKey": "chat.q.interests.opt.games",     "tags": { "interest:games": 1.0, "interest:creative": 0.5, "interest:code": 0.4 } },
+        { "id": "infra",     "labelKey": "chat.q.interests.opt.infra",     "tags": { "interest:infra": 1.0, "interest:code": 0.3 } },
+        { "id": "business",  "labelKey": "chat.q.interests.opt.business",  "tags": { "interest:business": 1.0, "interest:data": 0.4 } }
+      ]
+    },
+    {
+      "id": "goal",
+      "type": "single",
+      "promptKey": "chat.q.goal.prompt",
+      "options": [
+        { "id": "salary",   "labelKey": "chat.q.goal.opt.salary",   "tags": { "goal:salary": 1.0 } },
+        { "id": "stable",   "labelKey": "chat.q.goal.opt.stable",   "tags": { "goal:stable": 1.0 } },
+        { "id": "remote",   "labelKey": "chat.q.goal.opt.remote",   "tags": { "goal:remote": 1.0 } },
+        { "id": "freelance","labelKey": "chat.q.goal.opt.freelance","tags": { "goal:freelance": 1.0, "goal:remote": 0.5 } },
+        { "id": "build",    "labelKey": "chat.q.goal.opt.build",    "tags": { "goal:build": 1.0 } },
+        { "id": "research", "labelKey": "chat.q.goal.opt.research", "tags": { "goal:research": 1.0 } }
+      ]
+    },
+    {
+      "id": "workstyle",
+      "type": "single",
+      "promptKey": "chat.q.workstyle.prompt",
+      "options": [
+        { "id": "collab",     "labelKey": "chat.q.workstyle.opt.collab",     "tags": { "workstyle:collab": 1.0 } },
+        { "id": "solo",       "labelKey": "chat.q.workstyle.opt.solo",       "tags": { "workstyle:solo": 1.0, "workstyle:deep": 0.6 } },
+        { "id": "fast",       "labelKey": "chat.q.workstyle.opt.fast",       "tags": { "workstyle:fast": 1.0, "goal:build": 0.3 } },
+        { "id": "structured", "labelKey": "chat.q.workstyle.opt.structured", "tags": { "workstyle:structured": 1.0, "goal:stable": 0.4 } }
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "single",
+      "promptKey": "chat.q.experience.prompt",
+      "options": [
+        { "id": "beginner",   "labelKey": "chat.q.experience.opt.beginner",   "tags": { "level:beginner": 1.0 } },
+        { "id": "some",       "labelKey": "chat.q.experience.opt.some",       "tags": { "level:some": 1.0 } },
+        { "id": "pro",        "labelKey": "chat.q.experience.opt.pro",        "tags": { "level:pro": 1.0 } }
+      ]
+    },
+    {
+      "id": "hours",
+      "type": "single",
+      "promptKey": "chat.q.hours.prompt",
+      "options": [
+        { "id": "light",     "labelKey": "chat.q.hours.opt.light",     "tags": { "hours:light": 1.0 } },
+        { "id": "steady",    "labelKey": "chat.q.hours.opt.steady",    "tags": { "hours:steady": 1.0 } },
+        { "id": "intensive", "labelKey": "chat.q.hours.opt.intensive", "tags": { "hours:intensive": 1.0 } }
+      ]
+    }
+  ],
+
+  "career_affinities": {
+    "data-scientist":     { "interest:data": 1.0, "interest:ai": 0.9, "interest:math": 0.8, "goal:salary": 0.7, "goal:research": 0.7, "workstyle:deep": 0.6, "level:some": 0.6, "level:pro": 0.8, "hours:steady": 0.5, "hours:intensive": 0.7 },
+    "data-analyst":       { "interest:data": 1.0, "interest:business": 0.7, "goal:stable": 0.7, "workstyle:collab": 0.5, "workstyle:structured": 0.5, "level:beginner": 0.7, "level:some": 0.8 },
+    "data-engineer":      { "interest:data": 0.9, "interest:infra": 0.8, "interest:code": 0.7, "goal:salary": 0.7, "goal:build": 0.6, "level:some": 0.5, "level:pro": 0.8 },
+    "ml-engineer":        { "interest:ai": 1.0, "interest:code": 0.8, "interest:data": 0.7, "interest:math": 0.6, "goal:salary": 0.9, "goal:build": 0.7, "level:pro": 0.9, "hours:intensive": 0.7 },
+    "nlp-specialist":     { "interest:ai": 1.0, "interest:data": 0.7, "interest:research": 0.6, "goal:research": 0.8, "workstyle:deep": 0.7, "level:pro": 0.9 },
+    "cv-engineer":        { "interest:ai": 1.0, "interest:math": 0.8, "interest:data": 0.6, "goal:research": 0.7, "goal:build": 0.6, "level:pro": 0.9 },
+    "genai-engineer":     { "interest:ai": 1.0, "interest:code": 0.7, "goal:salary": 0.9, "goal:build": 0.8, "workstyle:fast": 0.7, "level:some": 0.6, "level:pro": 0.9, "hours:intensive": 0.7 },
+    "frontend-dev":       { "interest:web": 1.0, "interest:design": 0.8, "interest:creative": 0.7, "goal:remote": 0.7, "goal:freelance": 0.8, "workstyle:collab": 0.6, "level:beginner": 0.8, "level:some": 0.9 },
+    "backend-dev":        { "interest:code": 0.9, "interest:web": 0.7, "interest:infra": 0.5, "goal:salary": 0.7, "goal:remote": 0.7, "level:some": 0.8, "level:pro": 0.8 },
+    "fullstack-dev":      { "interest:web": 0.9, "interest:code": 0.9, "goal:salary": 0.7, "goal:freelance": 0.9, "goal:remote": 0.8, "goal:build": 0.7, "workstyle:fast": 0.6, "level:some": 0.8 },
+    "mern-dev":           { "interest:web": 1.0, "interest:code": 0.8, "goal:freelance": 1.0, "goal:remote": 0.8, "level:beginner": 0.6, "level:some": 0.9, "hours:steady": 0.7 },
+    "python-django-dev":  { "interest:web": 0.8, "interest:code": 0.8, "interest:data": 0.4, "goal:remote": 0.7, "goal:freelance": 0.7, "level:some": 0.8 },
+    "mobile-dev":         { "interest:mobile": 1.0, "interest:code": 0.7, "goal:freelance": 0.7, "goal:remote": 0.7, "level:some": 0.7 },
+    "flutter-dev":        { "interest:mobile": 1.0, "interest:code": 0.7, "interest:design": 0.5, "goal:freelance": 0.8, "goal:remote": 0.7, "level:beginner": 0.7, "level:some": 0.9 },
+    "android-dev":        { "interest:mobile": 1.0, "interest:code": 0.8, "goal:salary": 0.6, "level:some": 0.7, "level:pro": 0.8 },
+    "ios-dev":            { "interest:mobile": 1.0, "interest:code": 0.8, "goal:salary": 0.7, "level:some": 0.7, "level:pro": 0.8 },
+    "devops-engineer":    { "interest:infra": 1.0, "interest:code": 0.7, "goal:salary": 0.8, "goal:stable": 0.7, "workstyle:deep": 0.6, "level:some": 0.6, "level:pro": 0.9 },
+    "cloud-engineer":     { "interest:infra": 1.0, "interest:code": 0.6, "goal:salary": 0.8, "goal:remote": 0.7, "level:some": 0.6, "level:pro": 0.9 },
+    "sre":                { "interest:infra": 0.9, "interest:code": 0.7, "goal:salary": 0.9, "goal:stable": 0.6, "workstyle:deep": 0.7, "level:pro": 1.0, "hours:intensive": 0.7 },
+    "cybersec-analyst":   { "interest:security": 1.0, "interest:code": 0.5, "goal:stable": 0.8, "goal:salary": 0.6, "workstyle:structured": 0.7, "level:some": 0.7, "level:pro": 0.8 },
+    "pentester":          { "interest:security": 1.0, "interest:code": 0.7, "goal:salary": 0.7, "workstyle:deep": 0.7, "workstyle:fast": 0.5, "level:pro": 0.9 },
+    "blockchain-dev":     { "interest:code": 0.8, "interest:business": 0.4, "goal:salary": 0.9, "goal:remote": 0.7, "level:some": 0.6, "level:pro": 0.9 },
+    "game-dev":           { "interest:games": 1.0, "interest:creative": 0.7, "interest:code": 0.7, "goal:build": 0.7, "workstyle:deep": 0.6, "level:some": 0.7 },
+    "ui-ux-designer":     { "interest:design": 1.0, "interest:creative": 0.9, "interest:web": 0.5, "goal:freelance": 0.8, "goal:remote": 0.8, "workstyle:collab": 0.7, "level:beginner": 0.9, "level:some": 0.9 },
+    "qa-engineer":        { "interest:code": 0.6, "goal:stable": 0.8, "workstyle:structured": 0.7, "workstyle:collab": 0.6, "level:beginner": 0.7, "level:some": 0.8 },
+    "bi-analyst":         { "interest:data": 0.9, "interest:business": 1.0, "goal:stable": 0.7, "workstyle:collab": 0.6, "level:beginner": 0.7, "level:some": 0.8 },
+    "solutions-architect":{ "interest:infra": 0.8, "interest:code": 0.7, "interest:business": 0.6, "goal:salary": 1.0, "workstyle:structured": 0.6, "level:pro": 1.0 },
+    "prompt-engineer":    { "interest:ai": 0.9, "interest:business": 0.5, "interest:creative": 0.6, "goal:salary": 0.7, "goal:build": 0.7, "workstyle:fast": 0.6, "level:beginner": 0.6, "level:some": 0.8 }
+  }
+}

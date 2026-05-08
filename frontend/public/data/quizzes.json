@@ -1,0 +1,527 @@
+{
+  "python": [
+    { "q": "What is the output of: print(type([]))", "options": ["<class 'list'>", "<class 'array'>", "<class 'tuple'>", "Error"], "correct": 0 },
+    { "q": "Which keyword defines a function in Python?", "options": ["function", "def", "fn", "lambda"], "correct": 1 },
+    { "q": "What does the `with` statement primarily provide?", "options": ["A loop", "Context management", "An import shortcut", "An exception handler"], "correct": 1 },
+    { "q": "Which collection type is unordered and has unique elements?", "options": ["list", "tuple", "set", "dict"], "correct": 2 },
+    { "q": "How do you start a list comprehension that doubles each item in xs?", "options": ["[2*x for x in xs]", "for x in xs: 2*x", "double(xs)", "{2*x for x in xs}"], "correct": 0 }
+  ],
+  "javascript": [
+    { "q": "What is the result of typeof null?", "options": ["\"null\"", "\"undefined\"", "\"object\"", "\"boolean\""], "correct": 2 },
+    { "q": "Which operator strictly checks value AND type?", "options": ["==", "===", "=", "!="], "correct": 1 },
+    { "q": "What does Array.prototype.map return?", "options": ["The mutated original array", "A new array of mapped values", "An iterator", "A Promise"], "correct": 1 },
+    { "q": "Which keyword creates a block-scoped, reassignable binding?", "options": ["var", "let", "const", "function"], "correct": 1 },
+    { "q": "What is the output of `Boolean('false')`?", "options": ["false", "true", "undefined", "TypeError"], "correct": 1 }
+  ],
+  "typescript": [
+    { "q": "What keyword makes a property optional?", "options": ["optional", "maybe", "?", "null"], "correct": 2 },
+    { "q": "Which utility type makes every property optional?", "options": ["Required<T>", "Partial<T>", "Pick<T,K>", "Omit<T,K>"], "correct": 1 },
+    { "q": "What does `as const` do to an object literal?", "options": ["Freezes it", "Widens its types", "Narrows it to a deeply readonly literal type", "Adds runtime checks"], "correct": 2 },
+    { "q": "How do you express \"a or b but never both\" in types?", "options": ["a & b", "a | b", "a ^ b", "Pick<a,b>"], "correct": 1 },
+    { "q": "Which option enables strict null checks?", "options": ["strictNullChecks", "noImplicitAny", "strictBindCallApply", "alwaysStrict"], "correct": 0 }
+  ],
+  "html-css": [
+    { "q": "Which CSS property creates a flexible container?", "options": ["display: block", "display: flex", "display: grid", "display: inline"], "correct": 1 },
+    { "q": "Which selector targets an element with id `nav`?", "options": [".nav", "#nav", "nav", "*nav"], "correct": 1 },
+    { "q": "Which unit is relative to the root element's font size?", "options": ["em", "rem", "px", "pt"], "correct": 1 },
+    { "q": "What does `position: sticky` require to work?", "options": ["A parent with overflow:hidden", "A `top`/`bottom` value and a scrollable ancestor", "JavaScript", "Flex container"], "correct": 1 },
+    { "q": "Which HTML tag is best for navigation links?", "options": ["<div>", "<section>", "<nav>", "<aside>"], "correct": 2 }
+  ],
+  "tailwind": [
+    { "q": "Which utility centers items along the main axis in flex?", "options": ["items-center", "justify-center", "place-center", "text-center"], "correct": 1 },
+    { "q": "Which prefix targets large screens (>= 1024px) by default?", "options": ["sm:", "md:", "lg:", "xl:"], "correct": 2 },
+    { "q": "How do you apply styles only on hover?", "options": ["onhover:bg-blue-500", "hover:bg-blue-500", ":hover bg-blue-500", "hover-bg-blue-500"], "correct": 1 },
+    { "q": "Which utility sets a fixed width?", "options": ["w-fixed", "w-64", "width-256", "fixed-w"], "correct": 1 },
+    { "q": "What does `dark:bg-slate-900` do?", "options": ["Always dark", "Applies bg only when html has class=dark", "Hides element in dark mode", "Throws an error"], "correct": 1 }
+  ],
+  "react": [
+    { "q": "Which hook is used for side effects?", "options": ["useState", "useEffect", "useRef", "useMemo"], "correct": 1 },
+    { "q": "What does the key prop help React do?", "options": ["Encrypt data", "Identify list items efficiently", "Optimize CSS", "Persist state"], "correct": 1 },
+    { "q": "Which hook memoizes a callback?", "options": ["useMemo", "useReducer", "useCallback", "useTransition"], "correct": 2 },
+    { "q": "What's the correct way to update state based on previous value?", "options": ["setX(x+1)", "setX(prev => prev+1)", "x++", "this.setState"], "correct": 1 },
+    { "q": "What error does using a hook inside a condition cause?", "options": ["TypeError", "Hook ordering violation", "Compile error", "None — it's allowed"], "correct": 1 }
+  ],
+  "vue": [
+    { "q": "Which directive renders a list?", "options": ["v-list", "v-for", "v-each", "v-loop"], "correct": 1 },
+    { "q": "Which API is preferred in Vue 3?", "options": ["Options API", "Composition API", "Mixin API", "Class API"], "correct": 1 },
+    { "q": "How do you two-way bind to an input?", "options": ["v-bind", "v-model", "v-input", "v-sync"], "correct": 1 },
+    { "q": "Which lifecycle hook fires after mount?", "options": ["created", "beforeMount", "mounted", "updated"], "correct": 2 },
+    { "q": "What is `ref()` used for?", "options": ["DOM refs only", "Wrapping a primitive in a reactive container", "Global state", "Styling"], "correct": 1 }
+  ],
+  "angular": [
+    { "q": "Which decorator marks a class as a component?", "options": ["@Module", "@Component", "@Injectable", "@Directive"], "correct": 1 },
+    { "q": "What is dependency injection for?", "options": ["CSS scoping", "Providing services to classes without manual instantiation", "Routing", "AOT"], "correct": 1 },
+    { "q": "Which file declares an Angular component template?", "options": [".html", ".css", ".module.ts", ".test.ts"], "correct": 0 },
+    { "q": "What is the purpose of NgModule?", "options": ["Routing only", "A unit of code organization", "A service worker", "A CSS scope"], "correct": 1 },
+    { "q": "What does `*ngFor` do?", "options": ["Conditional render", "List render", "Form binding", "Routing"], "correct": 1 }
+  ],
+  "nextjs": [
+    { "q": "Which router is the default in Next.js 14?", "options": ["pages router", "app router", "react-router", "wouter"], "correct": 1 },
+    { "q": "What does `'use client'` enable?", "options": ["SSR", "Client component", "Static export", "ISR"], "correct": 1 },
+    { "q": "Which file defines a route in the App Router?", "options": ["route.tsx", "page.tsx", "view.tsx", "render.tsx"], "correct": 1 },
+    { "q": "What is ISR?", "options": ["Internal Server Rendering", "Incremental Static Regeneration", "Initial Side Render", "Inline Server Reuse"], "correct": 1 },
+    { "q": "Which API replaces getStaticProps in App Router?", "options": ["loader()", "fetch() in Server Components", "useStatic", "getProps"], "correct": 1 }
+  ],
+  "java": [
+    { "q": "Which keyword creates a class instance?", "options": ["create", "new", "init", "alloc"], "correct": 1 },
+    { "q": "What is the JVM?", "options": ["A compiler", "A virtual machine that executes bytecode", "An IDE", "A web server"], "correct": 1 },
+    { "q": "Which collection allows duplicate elements?", "options": ["Set", "Map", "List", "TreeSet"], "correct": 2 },
+    { "q": "What does `final` on a method mean?", "options": ["Cannot be overridden", "Must be private", "Must be static", "Returns void"], "correct": 0 },
+    { "q": "Which exception is thrown by null dereference?", "options": ["NullException", "NullPointerException", "ReferenceException", "IllegalStateException"], "correct": 1 }
+  ],
+  "cpp": [
+    { "q": "Which header provides std::vector?", "options": ["<list>", "<vector>", "<array>", "<deque>"], "correct": 1 },
+    { "q": "What's the role of `unique_ptr`?", "options": ["Reference counting", "Sole ownership of a heap object", "Thread safety", "Stack allocation"], "correct": 1 },
+    { "q": "What does RAII stand for?", "options": ["Resource Acquisition Is Initialization", "Run-time Allocation Inline Inheritance", "Reference Address Internal Index", "Recursive Auto Initial Index"], "correct": 0 },
+    { "q": "Which C++ feature allows compile-time computation?", "options": ["constexpr", "static", "inline", "volatile"], "correct": 0 },
+    { "q": "What does `&` after a method name (e.g. `void f() &`) signal?", "options": ["Nothing", "Lvalue ref-qualifier", "Reference return", "Const method"], "correct": 1 }
+  ],
+  "csharp": [
+    { "q": "What's the purpose of `async`/`await`?", "options": ["Threading primitives", "Compose asynchronous operations linearly", "Prevent recursion", "Type erasure"], "correct": 1 },
+    { "q": "Which keyword declares a property?", "options": ["prop", "get", "{ get; set; }", "field"], "correct": 2 },
+    { "q": "What is LINQ used for?", "options": ["Linking DLLs", "Querying collections in a SQL-like syntax", "Logging", "Threading"], "correct": 1 },
+    { "q": "What does `?.` do?", "options": ["Coalesce nulls", "Null-conditional access", "Pattern match", "Boxing"], "correct": 1 },
+    { "q": "Which type represents a string in C#?", "options": ["str", "String", "string", "char[]"], "correct": 2 }
+  ],
+  "go": [
+    { "q": "How are concurrent tasks created in Go?", "options": ["threads", "goroutines", "fibers", "actors"], "correct": 1 },
+    { "q": "Which built-in type is used for unbuffered channels?", "options": ["chan", "buffered", "queue", "stream"], "correct": 0 },
+    { "q": "What does `defer` do?", "options": ["Skip execution", "Schedules a call to run when surrounding function returns", "Runs at compile time", "Suspends a goroutine"], "correct": 1 },
+    { "q": "How does Go handle errors?", "options": ["Exceptions", "Returned `error` values", "panic always", "Result types"], "correct": 1 },
+    { "q": "What's the zero value of a string?", "options": ["nil", "\"\"", "undefined", "0"], "correct": 1 }
+  ],
+  "rust": [
+    { "q": "Which keyword introduces a mutable variable?", "options": ["mut", "var", "let mut", "let mutable"], "correct": 2 },
+    { "q": "What does the borrow checker enforce?", "options": ["Memory safety without garbage collection", "Style", "Single-threadedness", "Always GC'd objects"], "correct": 0 },
+    { "q": "Which trait makes a type printable with {:?}?", "options": ["Display", "Debug", "Print", "ToString"], "correct": 1 },
+    { "q": "What is `Result<T, E>`?", "options": ["A future", "An enum for fallible computations", "A trait", "A macro"], "correct": 1 },
+    { "q": "What does `?` after a Result do?", "options": ["Optional unwrap", "Propagate error early-return", "Boolean cast", "Compile-time assert"], "correct": 1 }
+  ],
+  "kotlin": [
+    { "q": "Which keyword declares a read-only variable?", "options": ["var", "val", "let", "const"], "correct": 1 },
+    { "q": "How are nullable types expressed?", "options": ["?", "Optional<T>", "Maybe<T>", "T | null"], "correct": 0 },
+    { "q": "What does `data class` give you for free?", "options": ["Threading", "equals/hashCode/toString/copy", "Persistence", "Reflection"], "correct": 1 },
+    { "q": "Which feature lets you call extension methods?", "options": ["Mixins", "Extension functions", "Traits", "Categories"], "correct": 1 },
+    { "q": "What does `?.` do?", "options": ["Coalesce", "Safe call — null if receiver is null", "Spread", "Cast"], "correct": 1 }
+  ],
+  "swift": [
+    { "q": "Which type system feature lets a value be absent?", "options": ["Maybe", "Optional", "Nullable", "Empty"], "correct": 1 },
+    { "q": "What does `guard` provide?", "options": ["Early return for unhappy paths", "Protocol conformance", "Async dispatch", "Memory protection"], "correct": 0 },
+    { "q": "Which keyword creates a class instance variable that can change?", "options": ["let", "var", "const", "mut"], "correct": 1 },
+    { "q": "What's a property wrapper used for?", "options": ["Threading", "Encapsulating shared logic for property storage", "Networking", "Reflection"], "correct": 1 },
+    { "q": "Which framework is for declarative UI?", "options": ["UIKit", "SwiftUI", "AppKit", "Combine"], "correct": 1 }
+  ],
+  "r-lang": [
+    { "q": "Which package provides `ggplot2`?", "options": ["base R", "tidyverse", "lattice", "Rcpp"], "correct": 1 },
+    { "q": "Which operator assigns?", "options": ["=", "<-", "==", ":="], "correct": 1 },
+    { "q": "What does `dplyr::filter()` do?", "options": ["Reorder columns", "Subset rows by condition", "Group rows", "Pivot data"], "correct": 1 },
+    { "q": "What is a tibble?", "options": ["A plot type", "A modern data frame", "A model object", "A package"], "correct": 1 },
+    { "q": "Which function applies a function over a list?", "options": ["lapply", "loop", "iter", "apply.list"], "correct": 0 }
+  ],
+  "php": [
+    { "q": "Which symbol prefixes a variable?", "options": ["$", "@", "%", "&"], "correct": 0 },
+    { "q": "What does `===` check?", "options": ["Loose equality", "Strict equality (value + type)", "Reference equality", "Identity"], "correct": 1 },
+    { "q": "Which framework is most popular for PHP web apps?", "options": ["Slim", "Symfony", "Laravel", "CakePHP"], "correct": 2 },
+    { "q": "What does `composer` manage?", "options": ["PHP versions", "Dependencies", "Tests", "Servers"], "correct": 1 },
+    { "q": "What does `?int` mean as a return type?", "options": ["Bitwise int", "Optional int (int or null)", "Unsigned int", "Type alias"], "correct": 1 }
+  ],
+  "nodejs": [
+    { "q": "What module creates an HTTP server in Node?", "options": ["fs", "path", "http", "url"], "correct": 2 },
+    { "q": "Which API is non-blocking?", "options": ["fs.readFileSync", "fs.readFile", "fs.openSync", "fs.statSync"], "correct": 1 },
+    { "q": "What is the event loop?", "options": ["A blocking loop", "Mechanism that schedules async callbacks", "A promise queue only", "A timer"], "correct": 1 },
+    { "q": "Where do package metadata + scripts live?", "options": ["package-lock.json", ".npmrc", "package.json", "node.config"], "correct": 2 },
+    { "q": "Which command installs a dependency as dev-only?", "options": ["npm install -g", "npm install -D", "npm install -P", "npm install --save"], "correct": 1 }
+  ],
+  "express": [
+    { "q": "Which method handles a POST request?", "options": ["app.send()", "app.post()", "app.handle()", "app.write()"], "correct": 1 },
+    { "q": "What's middleware?", "options": ["A database driver", "A function with (req, res, next)", "A routing class", "A test runner"], "correct": 1 },
+    { "q": "How do you parse JSON request bodies?", "options": ["app.use(express.json())", "app.parse('json')", "JSON.parse", "Built-in by default"], "correct": 0 },
+    { "q": "What does `next(err)` do?", "options": ["Calls next route", "Skips to error-handling middleware", "Throws", "Crashes the server"], "correct": 1 },
+    { "q": "What's a typical Express response status for created resources?", "options": ["200", "201", "204", "301"], "correct": 1 }
+  ],
+  "django": [
+    { "q": "Django follows which pattern?", "options": ["MVC", "MVT", "MVVM", "MVP"], "correct": 1 },
+    { "q": "Which file maps URLs to views?", "options": ["models.py", "urls.py", "settings.py", "admin.py"], "correct": 1 },
+    { "q": "What does `python manage.py migrate` do?", "options": ["Restart server", "Apply DB schema changes", "Run tests", "Format code"], "correct": 1 },
+    { "q": "What is the ORM?", "options": ["A template engine", "Object-Relational Mapper for DB queries", "A CSS framework", "A request hook"], "correct": 1 },
+    { "q": "Which class is the foundation for forms?", "options": ["forms.Form", "forms.View", "forms.Model", "forms.Page"], "correct": 0 }
+  ],
+  "flask": [
+    { "q": "Which decorator binds a URL to a Flask view?", "options": ["@app.url()", "@app.route()", "@app.bind()", "@app.path()"], "correct": 1 },
+    { "q": "What does `Blueprint` allow?", "options": ["Modular route registration", "Database migrations", "JWT auth", "Caching"], "correct": 0 },
+    { "q": "Which method returns JSON from a view?", "options": ["json()", "Response()", "jsonify()", "send_json()"], "correct": 2 },
+    { "q": "Where do environment-specific values usually go?", "options": ["app.py", "config.py / .env", "templates/", "static/"], "correct": 1 },
+    { "q": "Which extension is common for SQL?", "options": ["Flask-SQL", "Flask-SQLAlchemy", "Flask-DB", "Flask-Mongo"], "correct": 1 }
+  ],
+  "fastapi": [
+    { "q": "What does FastAPI use for type-driven validation?", "options": ["pydantic", "marshmallow", "attrs", "dataclasses"], "correct": 0 },
+    { "q": "What docs does it auto-generate?", "options": ["Markdown", "OpenAPI / Swagger", "RST", "Asciidoc"], "correct": 1 },
+    { "q": "Which decorator declares a GET route?", "options": ["@app.get", "@app.route(GET)", "@app.handler", "@app.method('GET')"], "correct": 0 },
+    { "q": "What's the recommended async server?", "options": ["uvicorn", "gunicorn (sync)", "node", "wsgiref"], "correct": 0 },
+    { "q": "How are dependencies injected?", "options": ["@inject", "Depends()", "Provider()", "Inject()"], "correct": 1 }
+  ],
+  "spring": [
+    { "q": "Which annotation marks a Spring service?", "options": ["@Component", "@Service", "@Bean", "@Provider"], "correct": 1 },
+    { "q": "What is auto-configuration in Spring Boot?", "options": ["Magic", "Sensible defaults wired by classpath inference", "A separate library", "Build cache"], "correct": 1 },
+    { "q": "Which file controls dependencies in Maven?", "options": ["build.gradle", "pom.xml", "Cargo.toml", "Pipfile"], "correct": 1 },
+    { "q": "Which annotation maps a REST endpoint?", "options": ["@Path", "@RestController + @GetMapping", "@Servlet", "@Controller-only"], "correct": 1 },
+    { "q": "Spring Data JPA reduces what?", "options": ["Build time", "Boilerplate database code", "Memory", "Threading"], "correct": 1 }
+  ],
+  "rest-apis": [
+    { "q": "Which HTTP status code means \"Created\"?", "options": ["200", "201", "204", "301"], "correct": 1 },
+    { "q": "What's idempotent?", "options": ["A self-modifying request", "A request that can be repeated with the same result", "A request that fails", "A request without side effects"], "correct": 1 },
+    { "q": "Which method should NOT change server state?", "options": ["GET", "POST", "DELETE", "PUT"], "correct": 0 },
+    { "q": "What's the convention for `409`?", "options": ["Forbidden", "Conflict", "Gone", "Moved"], "correct": 1 },
+    { "q": "Which header does authorisation usually go in?", "options": ["Cookie", "X-Auth", "Authorization", "WWW"], "correct": 2 }
+  ],
+  "graphql": [
+    { "q": "Which keyword fetches data?", "options": ["fetch", "get", "query", "select"], "correct": 2 },
+    { "q": "What's a resolver?", "options": ["A reducer", "A function that returns the value of a field", "A type", "A schema directive"], "correct": 1 },
+    { "q": "What's a fragment used for?", "options": ["Sharing a piece of selection set", "Pagination", "Auth", "Mutation"], "correct": 0 },
+    { "q": "Which spec defines the type system?", "options": ["OpenAPI", "JSON Schema", "GraphQL SDL", "Protobuf"], "correct": 2 },
+    { "q": "Subscriptions typically use which transport?", "options": ["HTTP polling", "WebSockets", "TCP", "SSE only"], "correct": 1 }
+  ],
+  "react-native": [
+    { "q": "Which is the equivalent of <div>?", "options": ["<Box>", "<Block>", "<View>", "<Container>"], "correct": 2 },
+    { "q": "Which API creates navigation between screens?", "options": ["@react-navigation/native", "react-router-dom", "wouter", "navigate.js"], "correct": 0 },
+    { "q": "How is styling typically expressed?", "options": ["CSS files", "StyleSheet objects", "SCSS", "Tailwind only"], "correct": 1 },
+    { "q": "Which command starts the dev server?", "options": ["npm run dev", "npx react-native start", "expo run", "rn dev"], "correct": 1 },
+    { "q": "What's `useNativeDriver` for?", "options": ["Animations off the JS thread", "DB access", "Image loading", "Bridging modules"], "correct": 0 }
+  ],
+  "flutter": [
+    { "q": "What's Flutter's primary language?", "options": ["Java", "Kotlin", "Dart", "Swift"], "correct": 2 },
+    { "q": "What's the smallest UI unit?", "options": ["Activity", "View", "Widget", "Component"], "correct": 2 },
+    { "q": "Which widget arranges children vertically?", "options": ["Row", "Column", "Stack", "Wrap"], "correct": 1 },
+    { "q": "What's `setState` for in StatefulWidget?", "options": ["Build the widget tree", "Schedule a rebuild after state change", "Render to canvas", "Persist data"], "correct": 1 },
+    { "q": "Which command builds for Android release?", "options": ["flutter build apk --release", "flutter run -release", "flutter publish", "flutter assemble"], "correct": 0 }
+  ],
+  "android-native": [
+    { "q": "Which UI toolkit is recommended in modern Android?", "options": ["XML Views only", "Jetpack Compose", "Flutter", "React Native"], "correct": 1 },
+    { "q": "What's an Activity?", "options": ["A service", "A single, focused thing the user can do", "A database", "A worker"], "correct": 1 },
+    { "q": "Which file declares permissions?", "options": ["build.gradle", "AndroidManifest.xml", "permissions.json", "app.config"], "correct": 1 },
+    { "q": "Which library scopes background work?", "options": ["Retrofit", "WorkManager", "OkHttp", "Glide"], "correct": 1 },
+    { "q": "Which language is preferred for Android in 2026?", "options": ["Java", "Kotlin", "Scala", "Groovy"], "correct": 1 }
+  ],
+  "ios-native": [
+    { "q": "Which framework is declarative?", "options": ["UIKit", "SwiftUI", "AppKit", "Foundation"], "correct": 1 },
+    { "q": "Where does an iOS app's entry typically live?", "options": ["main.swift only", "App protocol implementation", "AppDelegate.h", "Info.plist"], "correct": 1 },
+    { "q": "Which property wrapper provides observable state in SwiftUI?", "options": ["@State", "@IBOutlet", "@IBAction", "@Observable (or @State)"], "correct": 0 },
+    { "q": "What's Combine?", "options": ["A view library", "A reactive streams framework", "A test framework", "A networking lib"], "correct": 1 },
+    { "q": "Which build system does Xcode use?", "options": ["Bazel", "xcodebuild / Swift Package Manager", "Cargo", "Make"], "correct": 1 }
+  ],
+  "sql": [
+    { "q": "Which clause filters grouped results?", "options": ["WHERE", "HAVING", "FILTER", "GROUP BY"], "correct": 1 },
+    { "q": "Which join returns only matching rows from both sides?", "options": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "FULL JOIN"], "correct": 2 },
+    { "q": "Which command creates a new table?", "options": ["MAKE TABLE", "CREATE TABLE", "ADD TABLE", "NEW TABLE"], "correct": 1 },
+    { "q": "Which keyword removes duplicates?", "options": ["UNIQUE", "DISTINCT", "DEDUPE", "ONLY"], "correct": 1 },
+    { "q": "What does `LIMIT 10` do?", "options": ["Restricts updates", "Returns at most 10 rows", "Adds an index", "Changes timeout"], "correct": 1 }
+  ],
+  "mongodb": [
+    { "q": "Which method inserts a single document?", "options": ["insert()", "add()", "insertOne()", "putOne()"], "correct": 2 },
+    { "q": "Which stage groups documents?", "options": ["$match", "$group", "$sort", "$project"], "correct": 1 },
+    { "q": "What's the default port?", "options": ["3306", "5432", "27017", "6379"], "correct": 2 },
+    { "q": "Which type identifies documents uniquely by default?", "options": ["UUID", "ObjectId", "GUID", "Sequence"], "correct": 1 },
+    { "q": "Which operator finds documents where a field equals a value?", "options": ["$eq", "$is", "$equal", "$where"], "correct": 0 }
+  ],
+  "pandas": [
+    { "q": "Which method handles missing values?", "options": ["dropna()", "remove()", "clean()", "strip()"], "correct": 0 },
+    { "q": "What does `df.groupby('col').mean()` produce?", "options": ["A scalar", "A grouped DataFrame summarised by mean", "A list", "An exception"], "correct": 1 },
+    { "q": "Which method merges DataFrames on a key?", "options": ["concat", "merge", "join_left", "union"], "correct": 1 },
+    { "q": "Which attribute returns the row count?", "options": ["len(df)", "df.size", "df.shape[0]", "Both 1 and 3"], "correct": 3 },
+    { "q": "What does `iloc` index by?", "options": ["Labels", "Integer positions", "Booleans", "Names"], "correct": 1 }
+  ],
+  "numpy": [
+    { "q": "Which function creates an array of zeros?", "options": ["np.zero()", "np.zeros()", "np.empty()", "np.null()"], "correct": 1 },
+    { "q": "What's broadcasting?", "options": ["Print outputs", "Auto-aligning shapes for elementwise ops", "Network IO", "Memoization"], "correct": 1 },
+    { "q": "Which dtype is 64-bit float?", "options": ["int64", "float32", "float64", "double32"], "correct": 2 },
+    { "q": "How do you compute matrix product?", "options": ["a*b", "a@b", "a.cross(b)", "np.combine(a,b)"], "correct": 1 },
+    { "q": "Which function returns evenly spaced numbers?", "options": ["np.range", "np.linspace", "np.evenly", "np.between"], "correct": 1 }
+  ],
+  "data-viz": [
+    { "q": "Which chart best shows distribution?", "options": ["Pie chart", "Histogram", "Line chart", "Scatter plot"], "correct": 1 },
+    { "q": "When are stacked bars misleading?", "options": ["Always", "When comparing parts within a single category is hard", "Never", "Only with logs"], "correct": 1 },
+    { "q": "What's the y-axis convention for time series?", "options": ["Always start at zero", "Start where data lives, but show context", "Must use log", "Hidden"], "correct": 1 },
+    { "q": "Which library is built on Matplotlib?", "options": ["Plotly", "Seaborn", "Bokeh", "Altair"], "correct": 1 },
+    { "q": "Which encoding is best for ranking categories?", "options": ["Color hue", "Position (length)", "Texture", "Random shapes"], "correct": 1 }
+  ],
+  "powerbi": [
+    { "q": "Which language do measures use?", "options": ["M", "DAX", "SQL", "Python"], "correct": 1 },
+    { "q": "What's Power Query?", "options": ["A visualization", "An ETL/transformation tool", "A driver", "A connector"], "correct": 1 },
+    { "q": "What is a Star Schema?", "options": ["A UI layout", "A modeling pattern with fact + dimension tables", "A licence tier", "A connector"], "correct": 1 },
+    { "q": "Which feature lets you drill across dashboards?", "options": ["Bookmarks", "Drillthrough", "Slicers only", "RLS"], "correct": 1 },
+    { "q": "What is RLS?", "options": ["Row-Level Security", "Real-time Live Stream", "Report Layout System", "Refresh Limit Set"], "correct": 0 }
+  ],
+  "tableau": [
+    { "q": "Which file extension is a packaged workbook?", "options": [".tbw", ".twbx", ".twb", ".tdx"], "correct": 1 },
+    { "q": "What's a measure vs a dimension?", "options": ["Same thing", "Measures are aggregable numerics; dimensions categorize", "Dimensions are dates only", "Measures are strings"], "correct": 1 },
+    { "q": "Which feature filters across multiple sheets?", "options": ["Action", "Set", "Story", "Bin"], "correct": 0 },
+    { "q": "What's a calculated field?", "options": ["A user input only", "A field defined by an expression", "A static value", "A SQL view"], "correct": 1 },
+    { "q": "Which join is performed within Tableau?", "options": ["Inner only", "Inner/Left/Right/Full all supported", "Left only", "None"], "correct": 1 }
+  ],
+  "spark": [
+    { "q": "Spark's core abstraction is?", "options": ["DataFrame / RDD", "ResultSet", "Map", "Stream"], "correct": 0 },
+    { "q": "Which API is preferred over RDD?", "options": ["Spark SQL DataFrames / Datasets", "MapReduce", "Pig", "Hive shell"], "correct": 0 },
+    { "q": "What's a transformation vs an action?", "options": ["Same thing", "Transformations are lazy; actions trigger execution", "Actions are lazy", "Both run eagerly"], "correct": 1 },
+    { "q": "Which language drives PySpark?", "options": ["Python", "Java", "Scala", "R"], "correct": 0 },
+    { "q": "What is shuffling?", "options": ["A bug", "Repartitioning data across the cluster", "Encryption", "Caching"], "correct": 1 }
+  ],
+  "data-engineering": [
+    { "q": "What's an ETL pipeline?", "options": ["Encrypt-Test-Load", "Extract-Transform-Load", "Edit-Time-Log", "Event-Trace-Logger"], "correct": 1 },
+    { "q": "Which tool is commonly used to orchestrate workflows?", "options": ["Airflow", "Spark", "Tableau", "PostgreSQL"], "correct": 0 },
+    { "q": "What is a data warehouse optimised for?", "options": ["OLTP", "OLAP / analytics", "Real-time chat", "File storage"], "correct": 1 },
+    { "q": "Which storage format is columnar?", "options": ["CSV", "Parquet", "JSON", "XML"], "correct": 1 },
+    { "q": "What is data lineage?", "options": ["Encryption chain", "Tracking the origin and transformations of data", "A type system", "A compression scheme"], "correct": 1 }
+  ],
+  "machine-learning": [
+    { "q": "Which type of learning uses labeled data?", "options": ["Unsupervised", "Reinforcement", "Supervised", "Semi-supervised"], "correct": 2 },
+    { "q": "What does cross-validation help measure?", "options": ["Model bias only", "Generalisation to unseen data", "GPU usage", "Build time"], "correct": 1 },
+    { "q": "Which metric is best for imbalanced classification?", "options": ["Accuracy", "Precision/Recall/F1", "MSE", "AUC of ROC only"], "correct": 1 },
+    { "q": "What's overfitting?", "options": ["Model performs well on train but poorly on test", "Model is too small", "Bad feature engineering only", "All of the above"], "correct": 0 },
+    { "q": "Which algorithm splits data using axis-aligned thresholds?", "options": ["k-NN", "Decision Tree", "SVM", "Naive Bayes"], "correct": 1 }
+  ],
+  "deep-learning": [
+    { "q": "Which activation outputs values between 0 and 1?", "options": ["ReLU", "Tanh", "Sigmoid", "Linear"], "correct": 2 },
+    { "q": "What does backpropagation compute?", "options": ["Forward pass", "Gradients of loss w.r.t. weights", "Random weights", "Batch normalisation"], "correct": 1 },
+    { "q": "Which architecture excels at sequences?", "options": ["CNN", "Transformer / RNN", "k-NN", "SVM"], "correct": 1 },
+    { "q": "What is dropout for?", "options": ["Speeding training", "Regularisation", "Data augmentation", "Loss scaling"], "correct": 1 },
+    { "q": "Which library is from Meta?", "options": ["TensorFlow", "PyTorch", "JAX", "MXNet"], "correct": 1 }
+  ],
+  "nlp": [
+    { "q": "What does TF-IDF stand for?", "options": ["Total Frequency-Inverse Data", "Term Frequency-Inverse Document Frequency", "Text Format-Index Data", "None"], "correct": 1 },
+    { "q": "Which architecture popularised attention?", "options": ["LSTM", "GRU", "Transformer", "CNN"], "correct": 2 },
+    { "q": "What's tokenisation?", "options": ["Encryption", "Splitting text into units (tokens)", "Sentiment analysis", "Translation"], "correct": 1 },
+    { "q": "Which task identifies entities like names/dates?", "options": ["NER", "POS", "SRL", "QA"], "correct": 0 },
+    { "q": "Which library hosts pre-trained models?", "options": ["scikit-learn", "Hugging Face Transformers", "NumPy", "Pandas"], "correct": 1 }
+  ],
+  "computer-vision": [
+    { "q": "Which architecture is most common for image classification?", "options": ["LSTM", "CNN", "RNN", "GAN"], "correct": 1 },
+    { "q": "What does IoU measure?", "options": ["Image quality", "Overlap between predicted and ground-truth boxes", "Inference speed", "Model size"], "correct": 1 },
+    { "q": "What's data augmentation for?", "options": ["Increase training data variety", "Compress weights", "Speed up inference", "Quantise"], "correct": 0 },
+    { "q": "Which library is used for classical CV?", "options": ["Pandas", "OpenCV", "Matplotlib", "Pillow"], "correct": 1 },
+    { "q": "Which family of models generates images from text?", "options": ["LSTMs", "Diffusion / Transformers", "Naive Bayes", "k-Means"], "correct": 1 }
+  ],
+  "genai": [
+    { "q": "RAG stands for what?", "options": ["Random Algorithm Generator", "Retrieval-Augmented Generation", "Recursive Application Graph", "Real-time AI Gateway"], "correct": 1 },
+    { "q": "What's an embedding?", "options": ["A binary file", "A dense vector representation of meaning", "A loss function", "A token"], "correct": 1 },
+    { "q": "What does fine-tuning do?", "options": ["Replaces the model", "Continues training on a smaller, task-specific dataset", "Quantises", "Inferences"], "correct": 1 },
+    { "q": "Which is a common context-window unit?", "options": ["Tokens", "Bytes", "Lines", "Characters only"], "correct": 0 },
+    { "q": "What is hallucination in LLMs?", "options": ["Latency spikes", "Confident but wrong outputs", "Quantisation error", "Memory leak"], "correct": 1 }
+  ],
+  "mlops": [
+    { "q": "What's a feature store?", "options": ["UI library", "Centralised store of reusable, versioned features", "Storage for models only", "A type of DB"], "correct": 1 },
+    { "q": "Why monitor drift?", "options": ["For fun", "Detect data distribution changes that degrade models", "Make GPUs faster", "Reduce storage"], "correct": 1 },
+    { "q": "What does CI/CD do for ML?", "options": ["Speeds compilation", "Automates training, testing, deployment", "Generates labels", "Chooses metrics"], "correct": 1 },
+    { "q": "Which tool tracks experiments?", "options": ["MLflow", "Photoshop", "Excel only", "GitHub Issues"], "correct": 0 },
+    { "q": "What's model serving?", "options": ["Storing weights", "Exposing a model behind an API for inference", "Training", "Labelling"], "correct": 1 }
+  ],
+  "prompt-engineering": [
+    { "q": "Which technique provides examples in the prompt?", "options": ["Zero-shot", "Few-shot", "Chain-of-thought", "Cold-start"], "correct": 1 },
+    { "q": "What's chain-of-thought?", "options": ["Showing the model intermediate reasoning steps", "Loop unrolling", "Hyperparameter tuning", "Memory technique"], "correct": 0 },
+    { "q": "Why use system messages?", "options": ["For decoration", "Establish persona / rules of engagement", "Speed", "Cost"], "correct": 1 },
+    { "q": "Which is a good practice for reliable output?", "options": ["Vague language", "Specifying format and constraints", "Skipping examples", "Hiding intent"], "correct": 1 },
+    { "q": "What's a guardrail?", "options": ["A UI border", "A rule/check that constrains model behaviour", "A type of model", "A weights file"], "correct": 1 }
+  ],
+  "statistics": [
+    { "q": "What does p < 0.05 typically indicate?", "options": ["No significance", "Statistical significance", "Perfect correlation", "Sample too small"], "correct": 1 },
+    { "q": "Which measure is robust to outliers?", "options": ["Mean", "Median", "Variance", "Range"], "correct": 1 },
+    { "q": "What's correlation vs causation?", "options": ["Same", "Correlation is association; causation requires intervention", "Causation is weaker", "Both are visualisations"], "correct": 1 },
+    { "q": "Which distribution is symmetric and bell-shaped?", "options": ["Poisson", "Exponential", "Normal", "Uniform"], "correct": 2 },
+    { "q": "What does a confidence interval express?", "options": ["A range likely to contain the parameter", "Single best estimate", "Always 95%", "A p-value"], "correct": 0 }
+  ],
+  "linear-algebra": [
+    { "q": "What is a matrix times its inverse?", "options": ["Zero matrix", "Identity matrix", "Transpose", "Determinant"], "correct": 1 },
+    { "q": "What's an eigenvector?", "options": ["A random vector", "A vector that's only scaled by a transformation", "Always zero", "A row of a matrix"], "correct": 1 },
+    { "q": "Which property does the dot product have?", "options": ["Always zero", "Commutative for real vectors", "Returns a matrix", "Always 1"], "correct": 1 },
+    { "q": "What does rank measure?", "options": ["Determinant only", "Number of linearly independent columns", "Trace", "Inverse existence only"], "correct": 1 },
+    { "q": "Which decomposition factors A into UΣVᵀ?", "options": ["LU", "QR", "SVD", "Eigen"], "correct": 2 }
+  ],
+  "calculus": [
+    { "q": "The derivative measures the rate of change of what?", "options": ["A constant", "A function", "A variable's name", "An integer"], "correct": 1 },
+    { "q": "What does the gradient give in multivariable calculus?", "options": ["A scalar", "A vector of partial derivatives", "Always zero", "A second derivative"], "correct": 1 },
+    { "q": "Which rule differentiates f(g(x))?", "options": ["Product rule", "Chain rule", "Quotient rule", "Power rule"], "correct": 1 },
+    { "q": "What does the integral compute?", "options": ["Slope", "Area under a curve", "Maximum value only", "Tangent line"], "correct": 1 },
+    { "q": "What's a critical point?", "options": ["A breakpoint", "Where f' = 0 or undefined", "Inflection only", "A type of integral"], "correct": 1 }
+  ],
+  "discrete-math": [
+    { "q": "How many subsets does a 3-element set have?", "options": ["3", "6", "8", "9"], "correct": 2 },
+    { "q": "What's De Morgan's law?", "options": ["¬(A∧B) = ¬A ∨ ¬B", "A∧B = A∨B", "Always true", "Identity"], "correct": 0 },
+    { "q": "Which structure represents pairwise relationships?", "options": ["List", "Tree", "Graph", "Stack"], "correct": 2 },
+    { "q": "What does C(n,k) compute?", "options": ["Permutations", "Combinations of k from n", "GCD", "Factorial"], "correct": 1 },
+    { "q": "Which problem is NP-complete?", "options": ["Sorting", "SAT", "Linear search", "Hashing"], "correct": 1 }
+  ],
+  "git": [
+    { "q": "Which command creates a new branch?", "options": ["git new", "git branch", "git create", "git fork"], "correct": 1 },
+    { "q": "Which command pushes commits to a remote branch?", "options": ["git send", "git upload", "git push", "git submit"], "correct": 2 },
+    { "q": "How do you stage changes?", "options": ["git stage", "git add", "git push", "git stash"], "correct": 1 },
+    { "q": "What does `git rebase` do?", "options": ["Force push", "Re-applies commits onto another base", "Merges branches", "Deletes branches"], "correct": 1 },
+    { "q": "Which command shows commit history?", "options": ["git history", "git timeline", "git log", "git past"], "correct": 2 }
+  ],
+  "linux": [
+    { "q": "Which command lists files?", "options": ["dir", "ls", "show", "list"], "correct": 1 },
+    { "q": "What does `chmod 755 file` do?", "options": ["Encrypts", "Sets permissions rwxr-xr-x", "Compresses", "Renames"], "correct": 1 },
+    { "q": "Which command shows running processes?", "options": ["jobs", "ps / top", "list", "run"], "correct": 1 },
+    { "q": "Where does config typically live?", "options": ["/var", "/etc", "/usr/bin", "/opt"], "correct": 1 },
+    { "q": "Which signal does Ctrl+C send?", "options": ["SIGTERM", "SIGINT", "SIGKILL", "SIGHUP"], "correct": 1 }
+  ],
+  "bash": [
+    { "q": "What does $? represent?", "options": ["Last argument", "Exit code of last command", "PID of last process", "Current shell"], "correct": 1 },
+    { "q": "Which redirects stderr to stdout?", "options": ["1>&2", "2>&1", ">&2", "<2>"], "correct": 1 },
+    { "q": "How do you assign a variable?", "options": ["set X=1", "X = 1", "X=1", "let X 1"], "correct": 2 },
+    { "q": "Which loop iterates lines of a file?", "options": ["for x in $(cat f)", "while read line; do …; done < f", "until", "loop"], "correct": 1 },
+    { "q": "What does `set -e` do?", "options": ["Echoes commands", "Exits on any non-zero command", "Enables history", "Echoes env"], "correct": 1 }
+  ],
+  "docker": [
+    { "q": "What file defines a container build?", "options": ["docker.yml", "Dockerfile", "container.json", "docker.config"], "correct": 1 },
+    { "q": "Which directive sets the working directory inside an image?", "options": ["DIR", "WORKDIR", "CD", "PATH"], "correct": 1 },
+    { "q": "What's the difference between an image and a container?", "options": ["None", "Image is the template, container is a running instance", "Reverse of #2", "Same name, different size"], "correct": 1 },
+    { "q": "Which command lists running containers?", "options": ["docker list", "docker ps", "docker show", "docker run"], "correct": 1 },
+    { "q": "What does `docker compose up` do?", "options": ["Builds only", "Starts a multi-container app from compose.yaml", "Pushes images", "Cleans cache"], "correct": 1 }
+  ],
+  "kubernetes": [
+    { "q": "What's the smallest deployable unit?", "options": ["Container", "Pod", "Node", "Deployment"], "correct": 1 },
+    { "q": "Which object manages replicas?", "options": ["Pod", "Deployment / ReplicaSet", "Node", "Namespace"], "correct": 1 },
+    { "q": "Which resource exposes pods on a stable network?", "options": ["Ingress", "Service", "ConfigMap", "Secret"], "correct": 1 },
+    { "q": "What does `kubectl apply -f` do?", "options": ["Deletes", "Declarative apply of a manifest", "Lists", "Edits"], "correct": 1 },
+    { "q": "Which package manager is widely used?", "options": ["pip", "Helm", "Cargo", "Brew"], "correct": 1 }
+  ],
+  "ci-cd": [
+    { "q": "Which file configures GitHub Actions?", "options": [".gh-config", "Jenkinsfile", ".github/workflows/*.yml", "ci.json"], "correct": 2 },
+    { "q": "What's CI vs CD?", "options": ["Same thing", "CI builds & tests every change; CD deploys", "CI deploys; CD builds", "Both deploy"], "correct": 1 },
+    { "q": "What's a deploy artefact?", "options": ["A bug", "Versioned output of a build (image/binary)", "A test report only", "A log line"], "correct": 1 },
+    { "q": "Why use cache in pipelines?", "options": ["Hide secrets", "Speed up repeated dependency installs", "Encrypt", "Random"], "correct": 1 },
+    { "q": "What's blue/green deployment?", "options": ["Two parallel envs that allow zero-downtime cutover", "A colour scheme", "A test harness", "A linter"], "correct": 0 }
+  ],
+  "aws": [
+    { "q": "Which service is serverless compute?", "options": ["EC2", "S3", "Lambda", "RDS"], "correct": 2 },
+    { "q": "Which is object storage?", "options": ["EBS", "S3", "EFS", "FSx"], "correct": 1 },
+    { "q": "Which service provides managed Kubernetes?", "options": ["ECS", "EKS", "EBS", "ECR"], "correct": 1 },
+    { "q": "Which feature groups resources for billing/access?", "options": ["IAM", "VPC", "Tags + Organizations", "Region"], "correct": 2 },
+    { "q": "Which service does identity & permissions?", "options": ["IAM", "STS only", "KMS", "GuardDuty"], "correct": 0 }
+  ],
+  "azure": [
+    { "q": "Azure's identity service is called?", "options": ["AAD / Entra ID", "AWS IAM", "Cloud IAM", "Okta"], "correct": 0 },
+    { "q": "Which resource hosts containers?", "options": ["AKS / Container Apps", "VM only", "Storage", "Functions only"], "correct": 0 },
+    { "q": "Which is Azure's serverless function service?", "options": ["Azure Functions", "Lambda", "Cloud Run", "Step Functions"], "correct": 0 },
+    { "q": "Which service is for managed PostgreSQL?", "options": ["Azure SQL Server", "Cosmos DB", "Database for PostgreSQL", "Synapse"], "correct": 2 },
+    { "q": "Which file defines an ARM/Bicep deployment?", "options": ["azuredeploy.json or main.bicep", ".tf", "stack.yaml", "deploy.ini"], "correct": 0 }
+  ],
+  "gcp": [
+    { "q": "GCP's serverless containers service?", "options": ["Cloud Run", "Cloud Functions", "App Engine", "Cloud Tasks"], "correct": 0 },
+    { "q": "Which service is BigQuery?", "options": ["A messaging system", "Serverless analytics warehouse", "An OS", "A VM"], "correct": 1 },
+    { "q": "GCS stands for?", "options": ["Google Compute Service", "Google Cloud Storage", "General Compute System", "Geo Cloud Search"], "correct": 1 },
+    { "q": "Which service provides managed Kubernetes?", "options": ["GKE", "EKS", "AKS", "K8sCloud"], "correct": 0 },
+    { "q": "What's the IAM concept used to grant permissions to non-humans?", "options": ["Roles", "Service accounts", "Policies", "Groups"], "correct": 1 }
+  ],
+  "terraform": [
+    { "q": "Which command applies infrastructure changes?", "options": ["terraform apply", "terraform run", "terraform deploy", "terraform exec"], "correct": 0 },
+    { "q": "What does `state` track?", "options": ["Logs only", "Current resource mapping", "Secrets", "Build artefacts"], "correct": 1 },
+    { "q": "Which language does Terraform use?", "options": ["YAML", "HCL", "JSON only", "Python"], "correct": 1 },
+    { "q": "What's a module?", "options": ["A binary", "A reusable bundle of Terraform configs", "A type", "A test"], "correct": 1 },
+    { "q": "Which command shows planned changes?", "options": ["terraform plan", "terraform diff", "terraform show", "terraform status"], "correct": 0 }
+  ],
+  "cybersec-fundamentals": [
+    { "q": "What does the C in CIA triad stand for?", "options": ["Confidentiality", "Cryptography", "Compliance", "Control"], "correct": 0 },
+    { "q": "What's least privilege?", "options": ["Give every user admin", "Grant only the minimum permissions needed", "No permissions", "Single sign on"], "correct": 1 },
+    { "q": "What's MFA?", "options": ["Multi-Factor Authentication", "Many-File Access", "Multi-Function Adapter", "Modern Form Auth"], "correct": 0 },
+    { "q": "Which is a defense-in-depth example?", "options": ["Only firewall", "Layered controls (network, host, app, data)", "Single password", "No backups"], "correct": 1 },
+    { "q": "What's a phishing attack?", "options": ["Network scan", "Social engineering for credentials", "Buffer overflow", "DDoS"], "correct": 1 }
+  ],
+  "ethical-hacking": [
+    { "q": "Which framework documents adversary techniques?", "options": ["NIST", "MITRE ATT&CK", "ISO27001", "OWASP"], "correct": 1 },
+    { "q": "Which phase comes first in a pentest?", "options": ["Exploitation", "Reconnaissance", "Reporting", "Cleanup"], "correct": 1 },
+    { "q": "What's a CVE?", "options": ["Common Vulnerabilities and Exposures id", "Compiler version", "Cipher Vector Encoding", "Cookie variable"], "correct": 0 },
+    { "q": "Which tool is for network scanning?", "options": ["nmap", "git", "ssh", "curl"], "correct": 0 },
+    { "q": "What's privilege escalation?", "options": ["Going from low-priv access to higher", "Logging out", "Encrypting disk", "Lateral movement only"], "correct": 0 }
+  ],
+  "web-security": [
+    { "q": "Which OWASP risk involves untrusted data in queries?", "options": ["XSS", "CSRF", "Injection", "SSRF"], "correct": 2 },
+    { "q": "What does CSP help mitigate?", "options": ["DDoS", "XSS / data injection in browsers", "SQLi", "Hash collisions"], "correct": 1 },
+    { "q": "What's CSRF?", "options": ["Cross-Site Request Forgery", "Cookie Security Routing Filter", "Compute Server Refresh", "Cipher Salt Random Field"], "correct": 0 },
+    { "q": "Which HTTP attribute prevents JS reading a cookie?", "options": ["Secure", "HttpOnly", "SameSite", "Path"], "correct": 1 },
+    { "q": "What's the safest password handling?", "options": ["Plaintext", "MD5 hash", "Salted, slow KDF (bcrypt/argon2)", "Reversed string"], "correct": 2 }
+  ],
+  "cryptography": [
+    { "q": "Which is symmetric?", "options": ["RSA", "AES", "ECDSA", "X25519"], "correct": 1 },
+    { "q": "What's a salt?", "options": ["A flavour", "Random per-password value to defeat rainbow tables", "An IV", "A nonce only"], "correct": 1 },
+    { "q": "What does a digital signature provide?", "options": ["Encryption only", "Authentication + integrity", "Compression", "Confidentiality only"], "correct": 1 },
+    { "q": "Why prefer Argon2/bcrypt over SHA-256 for passwords?", "options": ["They're insecure", "They're slow / memory-hard, resistant to brute force", "They're faster", "They're random"], "correct": 1 },
+    { "q": "Which protocol secures HTTPS?", "options": ["SSH", "TLS", "PGP", "Kerberos"], "correct": 1 }
+  ],
+  "ui-ux": [
+    { "q": "Which is a high-fidelity design artifact?", "options": ["Sketch", "Wireframe", "Prototype", "Sitemap"], "correct": 2 },
+    { "q": "What's affordance?", "options": ["A feature flag", "A design that suggests its use", "A typography rule", "A grid system"], "correct": 1 },
+    { "q": "Which heuristic is on Nielsen's list?", "options": ["Always animate", "Match between system and real world", "Use modal dialogs always", "Hide errors"], "correct": 1 },
+    { "q": "What's user research goal?", "options": ["Confirm bias", "Understand user needs and pain points", "Design pixels", "Pick colours"], "correct": 1 },
+    { "q": "Which test measures usability?", "options": ["Unit tests", "Moderated/unmoderated usability testing", "Load tests", "Static analysis"], "correct": 1 }
+  ],
+  "figma": [
+    { "q": "Which feature allows reusable component variations?", "options": ["Frames", "Components & Variants", "Pages", "Layers"], "correct": 1 },
+    { "q": "What are auto-layouts good for?", "options": ["Pixel-precise layouts", "Responsive component design", "Decoration", "Exporting"], "correct": 1 },
+    { "q": "What's a design token?", "options": ["A binary", "A named design value (colour, spacing) reused across UI", "A login key", "An audit log"], "correct": 1 },
+    { "q": "Which feature lets multiple designers edit at once?", "options": ["Version branches", "Realtime multiplayer", "Plugins", "Sharing only"], "correct": 1 },
+    { "q": "What's a prototype interaction?", "options": ["A test", "Click/drag flows added to designs", "A code snippet", "An image"], "correct": 1 }
+  ],
+  "accessibility": [
+    { "q": "What WCAG level is the typical target?", "options": ["A", "AA", "AAA", "AAAA"], "correct": 1 },
+    { "q": "Which attribute associates a label with a form field?", "options": ["title", "for", "alt", "aria-name"], "correct": 1 },
+    { "q": "What's the minimum colour-contrast ratio for normal text (AA)?", "options": ["1:1", "3:1", "4.5:1", "7:1"], "correct": 2 },
+    { "q": "Which key set should never be a trap?", "options": ["Alt", "Tab focus", "Ctrl", "Shift"], "correct": 1 },
+    { "q": "What does ARIA do?", "options": ["Adds CSS", "Augments semantics for assistive tech", "Builds graphs", "Improves SEO only"], "correct": 1 }
+  ],
+  "agile": [
+    { "q": "How long is a typical Scrum sprint?", "options": ["1 day", "1-4 weeks", "2 months", "Unlimited"], "correct": 1 },
+    { "q": "What's a retrospective?", "options": ["A planning meeting", "A reflection meeting to improve the process", "A demo", "A report"], "correct": 1 },
+    { "q": "What's a user story format?", "options": ["As a <user>, I want <goal> so that <benefit>", "Title only", "Just acceptance criteria", "A diagram"], "correct": 0 },
+    { "q": "What's velocity?", "options": ["A defect rate", "Average story points completed per sprint", "A burndown axis only", "Time to market"], "correct": 1 },
+    { "q": "Who owns the product backlog?", "options": ["Scrum Master", "Product Owner", "Dev Team", "Stakeholders"], "correct": 1 }
+  ],
+  "tech-writing": [
+    { "q": "Which voice is preferred for instructions?", "options": ["Passive", "Active", "Subjunctive", "Conditional"], "correct": 1 },
+    { "q": "Where does a TL;DR belong?", "options": ["End", "Top", "Footnotes", "Anywhere"], "correct": 1 },
+    { "q": "What's a key principle of API docs?", "options": ["Be vague", "Show concrete request/response examples", "Hide errors", "Use marketing tone"], "correct": 1 },
+    { "q": "Which structure helps readability?", "options": ["Walls of text", "Short paragraphs, headings, lists", "All bold", "All italics"], "correct": 1 },
+    { "q": "What's the audience first principle?", "options": ["Write for yourself", "Tailor content to the reader's level", "Use jargon", "Be brief always"], "correct": 1 }
+  ],
+  "blockchain": [
+    { "q": "What's a smart contract?", "options": ["A legal document", "Code that runs on a blockchain", "A wallet", "A token"], "correct": 1 },
+    { "q": "Which language compiles to EVM bytecode?", "options": ["Solidity", "Python", "Go", "Java"], "correct": 0 },
+    { "q": "What's gas?", "options": ["A fuel", "Computational fee for executing transactions", "A token type", "An ERC standard"], "correct": 1 },
+    { "q": "What's the consensus mechanism Ethereum uses post-merge?", "options": ["PoW", "PoS", "DPoS", "PBFT"], "correct": 1 },
+    { "q": "What's an NFT?", "options": ["A fungible token", "A non-fungible (unique) token", "A test framework", "A wallet type"], "correct": 1 }
+  ],
+  "iot": [
+    { "q": "Which protocol is common for constrained devices?", "options": ["HTTP only", "MQTT", "FTP", "SOAP"], "correct": 1 },
+    { "q": "What's edge computing?", "options": ["Computing at the network edge near devices", "Cloud-only computing", "Decoration", "A blockchain layer"], "correct": 0 },
+    { "q": "Which microcontroller is popular for hobbyists?", "options": ["Arduino", "Mainframe", "ASIC", "FPGA only"], "correct": 0 },
+    { "q": "What does OTA stand for?", "options": ["Over The Air (firmware update)", "On The Application", "Out To Audit", "On Time Availability"], "correct": 0 },
+    { "q": "Which is a security concern in IoT?", "options": ["Default passwords", "Glass screens", "Compiler version", "Mouse drivers"], "correct": 0 }
+  ],
+  "ar-vr": [
+    { "q": "Which engine is widely used for XR?", "options": ["Unity", "Excel", "Photoshop", "Webflow"], "correct": 0 },
+    { "q": "What is 6DoF?", "options": ["6 degrees of freedom in head/hand tracking", "A test framework", "A controller name", "A texture format"], "correct": 0 },
+    { "q": "What does latency cause in VR?", "options": ["Cybersickness", "Better visuals", "More immersion", "No effect"], "correct": 0 },
+    { "q": "Which is an AR-specific iOS framework?", "options": ["ARKit", "Metal", "UIKit", "Combine"], "correct": 0 },
+    { "q": "What's spatial audio?", "options": ["3D-positioned sound", "Mono only", "Compressed audio", "Subtitle"], "correct": 0 }
+  ],
+  "testing": [
+    { "q": "What is TDD?", "options": ["Test-Driven Development", "Top-Down Design", "Total Domain Discovery", "Type-Driven Design"], "correct": 0 },
+    { "q": "Which test type checks integration of components?", "options": ["Unit", "Integration", "Static analysis", "Type check"], "correct": 1 },
+    { "q": "What's a test double?", "options": ["A real DB", "A stand-in (mock/stub/fake/spy)", "A duplicate test", "A clone"], "correct": 1 },
+    { "q": "What's flakiness?", "options": ["Always-failing tests", "Non-deterministic tests that sometimes fail", "Slow builds", "Crashing CI"], "correct": 1 },
+    { "q": "Which library is for E2E web testing?", "options": ["Vitest", "Playwright / Cypress", "Pytest", "JUnit"], "correct": 1 }
+  ],
+  "system-design": [
+    { "q": "Which technique reduces database read pressure?", "options": ["Sharding", "Caching", "Load balancing", "Replication"], "correct": 1 },
+    { "q": "What's CAP theorem about?", "options": ["Caching", "Tradeoffs between Consistency, Availability, Partition tolerance", "CPU usage", "Compression"], "correct": 1 },
+    { "q": "Which queue pattern decouples producers from consumers?", "options": ["Direct call", "Publish/Subscribe", "Synchronous RPC", "Polling only"], "correct": 1 },
+    { "q": "What's idempotency in APIs?", "options": ["Random behaviour", "Same effect when retried", "Only POST", "Only DELETE"], "correct": 1 },
+    { "q": "Why use a CDN?", "options": ["Hide bugs", "Serve static assets near users for speed", "Replace DB", "Authenticate users"], "correct": 1 }
+  ],
+  "data-structures": [
+    { "q": "What is the average HashMap lookup complexity?", "options": ["O(n)", "O(log n)", "O(1)", "O(n log n)"], "correct": 2 },
+    { "q": "Which structure is FIFO?", "options": ["Stack", "Queue", "Tree", "Heap"], "correct": 1 },
+    { "q": "What's the worst-case BST search time without balancing?", "options": ["O(log n)", "O(n)", "O(1)", "O(n²)"], "correct": 1 },
+    { "q": "Which algorithm sorts in O(n log n) on average?", "options": ["Bubble sort", "Quicksort", "Insertion sort", "Selection sort"], "correct": 1 },
+    { "q": "What problem does dynamic programming solve well?", "options": ["Truly random tasks", "Problems with overlapping subproblems and optimal substructure", "I/O bound tasks", "Concurrency"], "correct": 1 }
+  ]
+}
